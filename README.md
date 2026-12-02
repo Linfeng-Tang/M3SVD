@@ -46,7 +46,7 @@ We provide both **high-quality (clean/enhanced)** data and **degraded** data for
 
 ## ✨ News  
 
-- **[2026]** Our paper **“VideoFusion: A Spatio-Temporal Collaborative Network for Multi-modal Video Fusion”** has been accepted by **The IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2026**!  [[Paper]([https://arxiv.org/abs/2503.23359](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_VideoFusion_A_Spatio-Temporal_Collaborative_Network_for_Multi-modal_Video_Fusion_CVPR_2026_paper.html))] [[Code](https://github.com/Linfeng-Tang/VideoFusion)]
+- **[2026]** Our paper **“VideoFusion: A Spatio-Temporal Collaborative Network for Multi-modal Video Fusion”** has been accepted by **The IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2026**!  [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_VideoFusion_A_Spatio-Temporal_Collaborative_Network_for_Multi-modal_Video_Fusion_CVPR_2026_paper.html)] [[Code](https://github.com/Linfeng-Tang/VideoFusion)]
 
 - **[2025]** [**M3SVD**](https://github.com/Linfeng-Tang/M3SVD) dataset is officially released.
 
@@ -105,8 +105,7 @@ Example sequences (GIF previews):
 
 # 🔗 Related Work Using M3SVD
 
-### [VideoFusion](https://arxiv.org/abs/2503.23359) (CVPR 2026)
-Spatio-temporal collaborative network for multi-modal video fusion.  [[Paper]([https://arxiv.org/abs/2503.23359](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_VideoFusion_A_Spatio-Temporal_Collaborative_Network_for_Multi-modal_Video_Fusion_CVPR_2026_paper.html))] [[Code](https://github.com/Linfeng-Tang/VideoFusion)]
+### VideoFusion: A Spatio-Temporal Collaborative Network for Multi-modal Video (CVPR 2026).  [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_VideoFusion_A_Spatio-Temporal_Collaborative_Network_for_Multi-modal_Video_Fusion_CVPR_2026_paper.html)] [[Code](https://github.com/Linfeng-Tang/VideoFusion)]
 
 ---
 
