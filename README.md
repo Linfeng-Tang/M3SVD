@@ -102,13 +102,13 @@ Example sequences (GIF previews):
 
 ---
 
-# 📦 Dataset Availability
+% # 📦 Dataset Availability
 
-- Current release: **Test split**
-- Full dataset access: Please contact  
-  **linfeng0419@gmail.com**
+% - Current release: **Test split**
+% - Full dataset access: Please contact  
+%   **linfeng0419@gmail.com**
 
-We are open to academic collaboration and research usage.
+% We are open to academic collaboration and research usage.
 
 ---
 
