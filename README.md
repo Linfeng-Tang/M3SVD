@@ -101,7 +101,6 @@ Example sequences (GIF previews):
 ![Demo GIF](Video/Demo/0115_1831.gif)
 
 
-
 ---
 
 # 🔗 Related Work Using M3SVD
