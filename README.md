@@ -100,15 +100,7 @@ Example sequences (GIF previews):
 
 ![Demo GIF](Video/Demo/0115_1831.gif)
 
----
 
-% # 📦 Dataset Availability
-
-% - Current release: **Test split**
-% - Full dataset access: Please contact  
-%   **linfeng0419@gmail.com**
-
-% We are open to academic collaboration and research usage.
 
 ---
 
